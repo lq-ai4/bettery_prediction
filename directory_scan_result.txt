@@ -1,0 +1,108 @@
+目录扫描结果: D:\PythonProject3
+======================================================================
+
+所有文件列表:
+--------------------------------------------------
+.py        | Scan directory.py
+.txt       | battery_prediction_v2\3-16-report-2.txt
+.md        | battery_prediction_v2\CLAUDE.md
+.md        | battery_prediction_v2\README.md
+.csv       | battery_prediction_v2\data\DensoData_EIS_parameters.csv
+.csv       | battery_prediction_v2\data\test.csv
+.csv       | battery_prediction_v2\data\train.csv
+.txt       | battery_prediction_v2\data_leakage_report.txt
+.png       | battery_prediction_v2\outputs\ecm_diagnosis.png
+.png       | battery_prediction_v2\outputs\ecm_fitting_results.png
+.csv       | battery_prediction_v2\outputs\ecm_parameters_high_quality.csv
+.png       | battery_prediction_v2\outputs\ecm_prediction_results.png
+.csv       | battery_prediction_v2\outputs\ecm_prediction_summary.csv
+.png       | battery_prediction_v2\outputs\experiment_comparison.png
+.csv       | battery_prediction_v2\outputs\experiment_summary.csv
+.csv       | battery_prediction_v2\outputs\feature_importance.csv
+.png       | battery_prediction_v2\outputs\model_comparison.png
+.csv       | battery_prediction_v2\outputs\model_comparison_summary.csv
+.png       | battery_prediction_v2\outputs\residual_distribution.png
+.txt       | battery_prediction_v2\requirements.txt
+.py        | battery_prediction_v2\src\ecm_capacity_predictor.py
+.py        | battery_prediction_v2\src\ecm_diagnosis.py
+.py        | battery_prediction_v2\src\ecm_fitter.py
+.py        | battery_prediction_v2\src\features.py
+.py        | battery_prediction_v2\src\main.py
+.py        | battery_prediction_v2\src\train_models.py
+.txt       | battery_prediction_v2\瑙ｆ瀽_3_16.txt
+.txt       | directory_scan_result.txt
+.py        | eis_regression_pipeline\__init__.py
+.py        | eis_regression_pipeline\main.py
+.py        | eis_regression_pipeline\pipeline.py
+.py        | eis_regression_pipeline\sisso.py
+.py        | eis_regression_pipeline\utils.py
+.png       | eis_results\all_comparison.png
+.png       | eis_results\exampleDataBioLogic_bode.png
+.png       | eis_results\exampleDataBioLogic_nyquist.png
+.txt       | eis_results\exampleDataBioLogic_params.txt
+.png       | eis_results\exampleDataBioLogic_residuals.png
+.png       | eis_results\exampleDataGamry_bode.png
+.png       | eis_results\exampleDataGamry_nyquist.png
+.txt       | eis_results\exampleDataGamry_params.txt
+.png       | eis_results\exampleDataGamry_residuals.png
+.png       | eis_results\exampleData_bode.png
+.png       | eis_results\exampleData_nyquist.png
+.txt       | eis_results\exampleData_params.txt
+.png       | eis_results\exampleData_residuals.png
+
+
+目录结构:
+--------------------------------------------------
+PythonProject3/
+├── Scan directory.py
+├── directory_scan_result.txt
+├── battery_prediction_v2/
+│   ├── 3-16-report-2.txt
+│   ├── CLAUDE.md
+│   ├── README.md
+│   ├── data_leakage_report.txt
+│   ├── requirements.txt
+│   ├── 瑙ｆ瀽_3_16.txt
+│   ├── data/
+│   │   ├── DensoData_EIS_parameters.csv
+│   │   ├── test.csv
+│   │   ├── train.csv
+│   ├── outputs/
+│   │   ├── ecm_diagnosis.png
+│   │   ├── ecm_fitting_results.png
+│   │   ├── ecm_parameters_high_quality.csv
+│   │   ├── ecm_prediction_results.png
+│   │   ├── ecm_prediction_summary.csv
+│   │   ├── experiment_comparison.png
+│   │   ├── experiment_summary.csv
+│   │   ├── feature_importance.csv
+│   │   ├── model_comparison.png
+│   │   ├── model_comparison_summary.csv
+│   │   ├── residual_distribution.png
+│   ├── src/
+│   │   ├── ecm_capacity_predictor.py
+│   │   ├── ecm_diagnosis.py
+│   │   ├── ecm_fitter.py
+│   │   ├── features.py
+│   │   ├── main.py
+│   │   ├── train_models.py
+├── eis_regression_pipeline/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── pipeline.py
+│   ├── sisso.py
+│   ├── utils.py
+├── eis_results/
+│   ├── all_comparison.png
+│   ├── exampleDataBioLogic_bode.png
+│   ├── exampleDataBioLogic_nyquist.png
+│   ├── exampleDataBioLogic_params.txt
+│   ├── exampleDataBioLogic_residuals.png
+│   ├── exampleDataGamry_bode.png
+│   ├── exampleDataGamry_nyquist.png
+│   ├── exampleDataGamry_params.txt
+│   ├── exampleDataGamry_residuals.png
+│   ├── exampleData_bode.png
+│   ├── exampleData_nyquist.png
+│   ├── exampleData_params.txt
+│   ├── exampleData_residuals.png
